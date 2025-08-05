@@ -1,3 +1,6 @@
 Welcome to git training
 Second line added
 next new_lines added
+
+
+hey how is the class going
